@@ -47,6 +47,10 @@ modulN/
 
 W module 0 używamy tylko NumPy, żeby zrozumieć mechanizm. Od modułu 1 każdy odcinek ma dwie implementacje (PyTorch i TensorFlow), żebyś mógł porównać oba światy.
 
+## Zasada kodu w tym repo
+
+Cały kod jest gęsto komentowany po polsku: każda linijka ma wyjaśnić, **co** robi i **jak**, a nowe elementy Pythona (zmienna, lista, pętla, funkcja, import) są tłumaczone przy pierwszym użyciu. Dzięki temu repo uczy też podstaw Pythona.
+
 ## Licencja
 
 [MIT](LICENSE): używaj, zmieniaj, ucz się.
