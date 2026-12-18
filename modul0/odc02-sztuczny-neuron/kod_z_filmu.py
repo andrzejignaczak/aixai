@@ -18,7 +18,10 @@ bias = -0.7      # "próg lenistwa": kanapa ciągnie Neo do domu
 
 # Serce neuronu: wejścia razy wagi, wszystko dodane, plus bias. * to mnożenie.
 # Wynik wynosi 0.2 (w komputerze wychodzi 0.19999999999999996, bo ułamki są przybliżone).
-suma = pogoda * waga_pogody + czas * waga_czasu + ochota * waga_ochoty + bias
+suma = (pogoda * waga_pogody
+        + czas * waga_czasu
+        + ochota * waga_ochoty
+        + bias)   # nawias pozwala zapisać jedno wyrażenie w kilku linijkach
 
 # Funkcja aktywacji: decyzja tak albo nie.
 if suma > 0:                       # jeśli suma jest większa od zera...
