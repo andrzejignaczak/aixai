@@ -1,0 +1,7 @@
+# Moduł 0 (NumPy + matplotlib)
+numpy>=1.24
+matplotlib>=3.7
+
+# Od modułu 1 (odkomentuj, gdy dojdą odcinki)
+# torch
+# tensorflow

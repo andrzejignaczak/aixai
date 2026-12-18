@@ -1,0 +1,27 @@
+name: Sprawdź kod odcinków
+on: [push, pull_request]
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt nbclient ipykernel nbformat
+      - name: Uruchom skrypty modułu 0
+        env:
+          MPLBACKEND: Agg
+        run: |
+          for f in modul0/*/*.py; do
+            echo "== $f"; (cd "$(dirname "$f")" && python "$(basename "$f")")
+          done
+      - name: Uruchom notatniki
+        run: |
+          python - <<'PY'
+          import glob, nbformat
+          from nbclient import NotebookClient
+          for p in glob.glob("modul*/*/*.ipynb"):
+              print("==", p)
+              NotebookClient(nbformat.read(p, 4), timeout=120, resources={"metadata": {"path": p.rsplit("/", 1)[0]}}).execute()
+          PY
