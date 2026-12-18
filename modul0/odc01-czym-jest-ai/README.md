@@ -5,3 +5,5 @@ W tym odcinku bez kodu, tylko idea. Dla ciekawych: `reguly_vs_uczenie.py` to min
 ```bash
 python reguly_vs_uczenie.py
 ```
+
+- `kod_z_filmu.py`: kod z segmentu "kod linia po linii" w filmie, z komentarzem przy każdej linijce.
