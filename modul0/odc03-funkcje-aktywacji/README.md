@@ -6,3 +6,5 @@
 python aktywacje.py            # liczby
 python aktywacje.py --wykres   # + zapisuje aktywacje.png
 ```
+
+- `kod_z_filmu.py`: kod z segmentu "kod linia po linii" w filmie, z komentarzem przy każdej linijce.
