@@ -1,1 +1,52 @@
-# aixai
+# AI od podstaw: kod do odcinków
+
+Kod z serii filmów **„AI od podstaw”** na kanale [Ignatech na YouTube](https://www.youtube.com/@ignatech_pl).
+
+> **AI o AI, po ludzku.**
+
+Nazywam się Andrzej Ignaczak, w skrócie AI. Uczę sztucznej inteligencji od zera do eksperta: sieci neuronowe krok po kroku, z kodem w **PyTorch** i **TensorFlow** obok siebie.
+
+## Jak uruchomić
+
+Najprościej, bez instalowania czegokolwiek: otwórz notatnik w Google Colab (przycisk w folderze odcinka).
+
+Na własnym komputerze (Python 3.10+):
+
+```bash
+git clone https://github.com/andrzejignaczak/aixai.git
+cd aixai
+python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+python modul0/odc02-sztuczny-neuron/neuron.py
+```
+
+## Spis odcinków
+
+### Moduł 0: Podstawy
+
+| Odc. | Temat | Kod |
+|---|---|---|
+| 1 | Czym jest AI, ML, deep learning i LLM | [`modul0/odc01-czym-jest-ai`](modul0/odc01-czym-jest-ai) |
+| 2 | Sztuczny neuron (Neo) | [`modul0/odc02-sztuczny-neuron`](modul0/odc02-sztuczny-neuron) |
+| 3 | Funkcje aktywacji | [`modul0/odc03-funkcje-aktywacji`](modul0/odc03-funkcje-aktywacji) |
+| 4 | Matematyka AI bez strachu | [`modul0/odc04-matematyka-ai`](modul0/odc04-matematyka-ai) |
+| 5 | Pierwszy kod: Neo w Pythonie (Colab) | [`modul0/odc05-pierwszy-kod`](modul0/odc05-pierwszy-kod) |
+
+Kolejne moduły (sieci wielowarstwowe, CNN, RNN/LSTM, transformery i dalej) dojdą razem z odcinkami.
+
+## Struktura repozytorium
+
+```
+modulN/
+  odcNN-temat/
+    README.md          co jest w odcinku i jak uruchomić
+    *.py, *.ipynb      kod z filmu
+    pytorch/           od modułu 1: ta sama sieć w PyTorch
+    tensorflow/        od modułu 1: ta sama sieć w TensorFlow/Keras
+```
+
+W module 0 używamy tylko NumPy, żeby zrozumieć mechanizm. Od modułu 1 każdy odcinek ma dwie implementacje (PyTorch i TensorFlow), żebyś mógł porównać oba światy.
+
+## Licencja
+
+[MIT](LICENSE): używaj, zmieniaj, ucz się.
