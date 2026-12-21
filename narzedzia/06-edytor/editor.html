@@ -200,7 +200,7 @@ $('#brender').onclick=async()=>{if(rendering)return;await save();rendering=true;
  const oc=document.createElement('canvas');oc.width=W;oc.height=H;const o=oc.getContext('2d');const t0=performance.now();
  try{for(let f=0;f<n;f++){frame(o,f/fps);const b=await new Promise(r=>oc.toBlob(r,'image/jpeg',.92));await fetch('/api/render/frame',{method:'POST',body:b});
   if(f%12===0){msg(`render ${f}/${n} (${Math.round(f/n*100)}%)`);await new Promise(r=>setTimeout(r))}}
- msg('składanie dźwięku…');const r=await (await fetch('/api/render/finish',{method:'POST',body:'{}'})).json();msg(r.ok?`gotowe: 06-edytor/${r.file} (${((performance.now()-t0)/1000).toFixed(0)} s)`:r.error)}
+ msg('składanie dźwięku…');const r=await (await fetch('/api/render/finish',{method:'POST',body:'{}'})).json();msg(r.ok?`gotowe: ${r.file} (${((performance.now()-t0)/1000).toFixed(0)} s)`:r.error)}
  catch(e){msg('błąd renderu: '+e)}rendering=false;redraw()};
 
 /* ---------- start ---------- */

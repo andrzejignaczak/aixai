@@ -42,7 +42,7 @@ class H(http.server.SimpleHTTPRequestHandler):
             if u.path == '/api/assets':   # lista obrazów i audio do wyboru w edytorze
                 res = {'img': [], 'audio': []}
                 for dp, dn, fn in os.walk(ROOT):
-                    dn[:] = [x for x in dn if not x.startswith(('.', '__')) and x not in ('render', 'zrodla-gemini')]
+                    dn[:] = [x for x in dn if not x.startswith(('.', '__')) and x not in ('zrodla-gemini',)]
                     for f in fn:
                         rel = os.path.relpath(os.path.join(dp, f), ROOT).replace(os.sep, '/')
                         e = f.lower().rsplit('.', 1)[-1]
@@ -66,9 +66,9 @@ class H(http.server.SimpleHTTPRequestHandler):
                 return self.send_json({'ok': True, 'path': 'projekty/' + name})
             if u.path == '/api/render/begin':
                 cfg = json.loads(self.body())
-                os.makedirs(os.path.join(HERE, 'render'), exist_ok=True)
+                OUT = os.path.join(ROOT, '07-filmy'); os.makedirs(OUT, exist_ok=True)
                 name = os.path.basename(cfg['name']) or 'film'
-                tmp = os.path.join(HERE, 'render', name + '.video.mp4')
+                tmp = os.path.join(OUT, name + '.video.tmp.mp4')
                 R.clear(); R.update(cfg=cfg, name=name, tmp=tmp, n=0)
                 R['p'] = subprocess.Popen(
                     ['ffmpeg', '-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', str(cfg['fps']),
@@ -80,7 +80,7 @@ class H(http.server.SimpleHTTPRequestHandler):
                 return self.send_json({'n': R['n']})
             if u.path == '/api/render/finish':
                 R['p'].stdin.close(); R['p'].wait()
-                cfg = R['cfg']; out = os.path.join(HERE, 'render', R['name'] + '.mp4')
+                cfg = R['cfg']; out = os.path.join(ROOT, '07-filmy', R['name'] + '.mp4')
                 tracks = [(safe(t['path']), t['start']) for t in cfg['audio'] if t.get('path')]
                 if tracks:
                     cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-i', R['tmp']]
@@ -92,7 +92,7 @@ class H(http.server.SimpleHTTPRequestHandler):
                     subprocess.check_call(cmd); os.remove(R['tmp'])
                 else:
                     os.replace(R['tmp'], out)
-                return self.send_json({'ok': True, 'file': 'render/' + R['name'] + '.mp4', 'frames': R['n']})
+                return self.send_json({'ok': True, 'file': '07-filmy/' + R['name'] + '.mp4', 'frames': R['n']})
         except Exception as e:
             return self.send_json({'error': str(e)}, 500)
         self.send_json({'error': 'nieznane'}, 404)

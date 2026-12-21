@@ -5,6 +5,6 @@ Wymaga: Python 3 i ffmpeg w PATH. Folder 06-edytor musi leżeć w folderze Ignat
 2. W edytorze: lista plansz (lewo), podgląd (środek), właściwości (prawo), oś czasu warstw (dół).
    Klik w podgląd zaznacza warstwę, przeciąganie przesuwa; paski na osi: przeciągnij = start, prawy brzeg = czas animacji.
 3. Pole „audio” = ścieżka do mp3 względem Ignatech; przycisk ustawia czas planszy wg długości głosu.
-4. Ctrl+S zapis, Ctrl+Z cofnij, spacja odtwarza. „Renderuj MP4” -> render/<nazwa>.mp4 (ffmpeg, z dźwiękiem).
+4. Ctrl+S zapis, Ctrl+Z cofnij, spacja odtwarza. „Renderuj MP4” -> 07-filmy/<nazwa>.mp4 (ffmpeg, z dźwiękiem).
 Warstwy: text, emoji, image (np. 01-branding/pozy/*.png), code (linia po linii), rect. Animacje: fade, up, left, right, pop, type.
 Przejścia: fade, slide, wipe, zoom, flash.
