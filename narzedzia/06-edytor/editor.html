@@ -23,7 +23,7 @@ button{cursor:pointer}button:hover{background:#1f3170}button.pri{background:#0e7
 #msg{margin-left:auto;color:#ffd250}
 </style></head><body>
 <div id="top">
- <b style="color:#36e0ff">Ignatech · edytor</b>
+ <a href="/" style="color:#36e0ff;font-weight:bold;text-decoration:none">◀ Ignatech</a> <button id="bassets">📁 Assety</button>
  <select id="plist"></select><button id="bload">Otwórz</button><button id="bsave" class="pri">Zapisz (Ctrl+S)</button>
  <button id="bundo">↶</button>
  <span style="margin-left:12px">Nazwa: <input id="pname" size="16"></span>
@@ -35,7 +35,9 @@ button{cursor:pointer}button:hover{background:#1f3170}button.pri{background:#0e7
  <span id="tc" style="margin-left:10px;color:#8fa5d8"></span></div></div>
 <div id="pr"></div>
 <div id="tl"><div id="ruler"></div><div id="tlin"></div><div id="ph"></div></div>
-<datalist id="dimg"></datalist><datalist id="daud"></datalist>
+<div id="am" style="display:none;position:fixed;inset:40px;background:#0a1128f2;border:1px solid #36e0ff;border-radius:10px;z-index:9;padding:10px;overflow:auto">
+ <div style="display:flex;gap:8px;margin-bottom:8px"><input id="aq" placeholder="szukaj: nazwa, tag…" style="flex:1"><select id="ak"><option value="">wszystko</option><option>obraz</option><option>audio</option><option>wideo</option></select><button id="ax">✕</button></div>
+ <div id="ag" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px"></div></div><datalist id="dimg"></datalist><datalist id="daud"></datalist>
 <script>
 const FONT='"Inter","Segoe UI",Arial,sans-serif', MONO='Consolas,"DejaVu Sans Mono",monospace';
 const $=s=>document.querySelector(s), clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
@@ -203,8 +205,18 @@ $('#brender').onclick=async()=>{if(rendering)return;await save();rendering=true;
  msg('składanie dźwięku…');const r=await (await fetch('/api/render/finish',{method:'POST',body:'{}'})).json();msg(r.ok?`gotowe: ${r.file} (${((performance.now()-t0)/1000).toFixed(0)} s)`:r.error)}
  catch(e){msg('błąd renderu: '+e)}rendering=false;redraw()};
 
+
+/* ---------- wybór assetów ---------- */
+async function loadAssets(){const q=encodeURIComponent($('#aq').value),k=$('#ak').value;const a=await (await fetch(`/api/assets?q=${q}&kind=${k}`)).json();const g=$('#ag');g.innerHTML='';
+ a.forEach(x=>{const d=document.createElement('div');d.style.cssText='background:#14204a;border-radius:6px;padding:4px;cursor:pointer;text-align:center;font-size:11px;overflow:hidden';
+  d.innerHTML=(x.thumb?`<img src="/${x.thumb}" style="width:100%;height:90px;object-fit:contain;background:#000">`:'<div style="height:90px;display:flex;align-items:center;justify-content:center;font-size:34px">🔊</div>')+`<div>${x.name}</div>`+(x.dur?`<small>${x.dur.toFixed(1)} s</small>`:'');
+  d.onclick=()=>{const s=P.scenes[si];if(x.kind==='audio'){s.audio=x.path}else if(x.kind==='obraz'){const L=newLayer('image');L.src=x.path;L.h=500;s.layers.push(L);li=s.layers.length-1}
+   commit();$('#am').style.display='none';drawProps();drawTimeline();redraw()};g.appendChild(d)})}
+$('#bassets').onclick=()=>{$('#am').style.display='block';loadAssets()};$('#ax').onclick=()=>{$('#am').style.display='none'};
+$('#aq').oninput=loadAssets;$('#ak').onchange=loadAssets;
+
 /* ---------- start ---------- */
 (async()=>{await refreshList();const a=await (await fetch('/api/assets')).json();
- $('#dimg').innerHTML=a.img.map(x=>`<option value="${x}">`).join('');$('#daud').innerHTML=a.audio.map(x=>`<option value="${x}">`).join('');
+ $('#dimg').innerHTML=a.filter(x=>x.kind!=='audio').map(x=>`<option value="${x.path}">`).join('');$('#daud').innerHTML=a.filter(x=>x.kind==='audio').map(x=>`<option value="${x.path}">`).join('');
  const q=new URLSearchParams(location.search).get('p')||$('#plist').value;if(q)await load(q.endsWith('.json')?q:q+'.json');requestAnimationFrame(tick)})();
 </script></body></html>

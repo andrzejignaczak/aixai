@@ -1,0 +1,17 @@
+# Uruchom w folderze 06-edytor:  docker compose up -d --build
+# Folder Ignatech z hosta jest montowany jako /data (scenariusze, branding, projekty, assety, filmy).
+services:
+  ignatech:
+    build: .
+    container_name: ignatech-pulpit
+    restart: unless-stopped
+    volumes:
+      - ${IGNATECH_DIR:-/home/bybel/Pulpit/Ignatech}:/data
+    # Bez publikowania portu na świat: Cosmos łączy się po sieci Dockera.
+    # Do testów lokalnych odkomentuj:
+    # ports: ["127.0.0.1:8765:8765"]
+    networks: [cosmos]
+networks:
+  cosmos:
+    external: true
+    name: ${COSMOS_NETWORK:-cosmos-network}
