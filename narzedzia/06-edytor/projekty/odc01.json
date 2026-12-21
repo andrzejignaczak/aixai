@@ -1,0 +1,1056 @@
+{
+ "name": "odc01",
+ "title": "Czym jest sztuczna inteligencja?",
+ "width": 1920,
+ "height": 1080,
+ "fps": 24,
+ "scenes": [
+  {
+   "id": "01",
+   "name": "Hook",
+   "duration": 18.1,
+   "audio": "",
+   "notes": "Twój telefon rozpoznaje Twoją twarz. Czat pisze wypracowanie. Samochód sam hamuje przed przeszkodą. Wszyscy mówią, że to sztuczna inteligencja. Ale co to właściwie znaczy? Czy komputer naprawdę myśli? Dziś wyjaśnię to tak prosto, że po tym odcinku sam wytłumaczysz to znajomym.",
+   "transition": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "Hook",
+     "x": 960,
+     "y": 110,
+     "size": 64,
+     "color": "#36e0ff",
+     "align": "center",
+     "box": false,
+     "maxw": 1700,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "up",
+     "start": 0.2,
+     "dur": 0.6,
+     "end": null
+    },
+    {
+     "type": "text",
+     "text": "szybki montaż: telefon odblokowuje się twarzą, czat odpowiada, auto hamuje samo",
+     "x": 960,
+     "y": 540,
+     "size": 56,
+     "color": "#ffffff",
+     "align": "center",
+     "box": true,
+     "maxw": 1300,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "pop",
+     "start": 0.8,
+     "dur": 0.6,
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "name": "Powitanie",
+   "duration": 13.5,
+   "audio": "",
+   "notes": "Cześć, tu AI. Nie ta sztuczna, tylko prawdziwa. Dziś opowiem Wam o tej sztucznej. To pierwszy odcinek serii, w której zaczynamy od zera, a kończymy na budowaniu własnych sieci neuronowych.",
+   "transition": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "Powitanie",
+     "x": 960,
+     "y": 110,
+     "size": 64,
+     "color": "#36e0ff",
+     "align": "center",
+     "box": false,
+     "maxw": 1700,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "up",
+     "start": 0.2,
+     "dur": 0.6,
+     "end": null
+    },
+    {
+     "type": "text",
+     "text": "twarz albo logo, napis „AI × AI”",
+     "x": 960,
+     "y": 540,
+     "size": 56,
+     "color": "#ffffff",
+     "align": "center",
+     "box": true,
+     "maxw": 1300,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "pop",
+     "start": 0.8,
+     "dur": 0.6,
+     "end": null
+    },
+    {
+     "type": "image",
+     "text": "",
+     "x": 1450,
+     "y": 640,
+     "size": 70,
+     "color": "#fff",
+     "align": "center",
+     "box": false,
+     "maxw": 1500,
+     "src": "01-branding/pozy/a1-ai-wskazuje.png",
+     "h": 700,
+     "w": 400,
+     "anim": "left",
+     "start": 0.6,
+     "dur": 0.7,
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "name": "Komputer jest głupi",
+   "duration": 19.3,
+   "audio": "",
+   "notes": "Zacznijmy od czegoś, co może Cię zaskoczyć. Zwykły komputer jest bardzo szybki, ale zupełnie niemądry. Robi tylko to, co mu dokładnie każesz. Kalkulator wie, że dwa plus dwa to cztery, bo ktoś mu wpisał, jak się dodaje. Sam z siebie nie wymyśli niczego nowego.",
+   "transition": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "Komputer jest głupi",
+     "x": 960,
+     "y": 110,
+     "size": 64,
+     "color": "#36e0ff",
+     "align": "center",
+     "box": false,
+     "maxw": 1700,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "up",
+     "start": 0.2,
+     "dur": 0.6,
+     "end": null
+    },
+    {
+     "type": "text",
+     "text": "kalkulator z wielkim napisem „2 + 2 = 4”, obok mrugający kursor",
+     "x": 960,
+     "y": 540,
+     "size": 56,
+     "color": "#ffffff",
+     "align": "center",
+     "box": true,
+     "maxw": 1300,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "pop",
+     "start": 0.8,
+     "dur": 0.6,
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "name": "Przepis na kanapkę",
+   "duration": 16.0,
+   "audio": "",
+   "notes": "Program komputerowy to jak przepis na kanapkę. Krok pierwszy: weź chleb. Krok drugi: posmaruj masłem. Krok trzeci: połóż ser. Komputer wykona każdy krok idealnie. Ale jeśli w przepisie zabraknie słowa „nóż”, będzie stał bezradny nad masłem.",
+   "transition": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "Przepis na kanapkę",
+     "x": 960,
+     "y": 110,
+     "size": 64,
+     "color": "#36e0ff",
+     "align": "center",
+     "box": false,
+     "maxw": 1700,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "up",
+     "start": 0.2,
+     "dur": 0.6,
+     "end": null
+    },
+    {
+     "type": "text",
+     "text": "kartka z przepisem: 1. weź chleb, 2. posmaruj masłem, 3. połóż ser",
+     "x": 960,
+     "y": 540,
+     "size": 56,
+     "color": "#ffffff",
+     "align": "center",
+     "box": true,
+     "maxw": 1300,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "pop",
+     "start": 0.8,
+     "dur": 0.6,
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "name": "Czym jest AI",
+   "duration": 22.2,
+   "audio": "",
+   "notes": "Sztuczna inteligencja, w skrócie AI, to każdy program, który robi coś, do czego człowiek musiałby użyć głowy. Gra w szachy. Tłumaczy zdania. Rozpoznaje twarze. To bardzo szerokie pojęcie, jak słowo „sport”. Sport to i piłka nożna, i szachy, i pływanie. Tak samo AI to wiele różnych sposobów na zrobienie mądrego programu.",
+   "transition": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "Czym jest AI",
+     "x": 960,
+     "y": 110,
+     "size": 64,
+     "color": "#36e0ff",
+     "align": "center",
+     "box": false,
+     "maxw": 1700,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "up",
+     "start": 0.2,
+     "dur": 0.6,
+     "end": null
+    },
+    {
+     "type": "text",
+     "text": "duże koło z napisem „Sztuczna inteligencja”, wokół ikony: szachy, tłumacz, twarz",
+     "x": 960,
+     "y": 540,
+     "size": 56,
+     "color": "#ffffff",
+     "align": "center",
+     "box": true,
+     "maxw": 1300,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "pop",
+     "start": 0.8,
+     "dur": 0.6,
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "name": "Pierwszy sposób: reguły",
+   "duration": 18.1,
+   "audio": "",
+   "notes": "Najstarszy sposób to reguły. Ludzie siadali i wypisywali komputerowi: jeśli pada deszcz, weź parasol. Jeśli przeciwnik ruszy wieżą, bronią się tak i tak. Takie programy pisano już w latach pięćdziesiątych. W szachach działało to nawet nieźle, bo szachy mają jasne zasady.",
+   "transition": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "Pierwszy sposób: reguły",
+     "x": 960,
+     "y": 110,
+     "size": 64,
+     "color": "#36e0ff",
+     "align": "center",
+     "box": false,
+     "maxw": 1700,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "up",
+     "start": 0.2,
+     "dur": 0.6,
+     "end": null
+    },
+    {
+     "type": "text",
+     "text": "schemat: „JEŚLI pada deszcz → WEŹ parasol”",
+     "x": 960,
+     "y": 540,
+     "size": 56,
+     "color": "#ffffff",
+     "align": "center",
+     "box": true,
+     "maxw": 1300,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "pop",
+     "start": 0.8,
+     "dur": 0.6,
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "name": "Zagadka z kotem",
+   "duration": 28.1,
+   "audio": "",
+   "notes": "A teraz zagadka dla Ciebie. Spróbuj napisać reguły, po których komputer pozna kota na zdjęciu. Ma uszy? Pies też ma. Ma wąsy? Foka też ma. Ma cztery łapy? Stół też ma cztery nogi. A co, jeśli kot śpi zwinięty w kłębek i nie widać łap? Zatrzymaj film i pomyśl chwilę.” [pauza 2 sekundy] „Nie da się, prawda? Świat jest zbyt skomplikowany, żeby wszystko opisać regułami.",
+   "transition": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "Zagadka z kotem",
+     "x": 960,
+     "y": 110,
+     "size": 64,
+     "color": "#36e0ff",
+     "align": "center",
+     "box": false,
+     "maxw": 1700,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "up",
+     "start": 0.2,
+     "dur": 0.6,
+     "end": null
+    },
+    {
+     "type": "text",
+     "text": "rysunek kota; pojawiają się reguły: „ma uszy”, „ma wąsy”, „ma cztery łapy”; obok pies, który też pasuje",
+     "x": 960,
+     "y": 540,
+     "size": 56,
+     "color": "#ffffff",
+     "align": "center",
+     "box": true,
+     "maxw": 1300,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "pop",
+     "start": 0.8,
+     "dur": 0.6,
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "08",
+   "name": "Jak uczy się dziecko",
+   "duration": 21.0,
+   "audio": "",
+   "notes": "A teraz pomyśl, jak Ty nauczyłeś się rozpoznawać koty. Czy ktoś dał Ci listę reguł? Nie. Mama w parku pokazywała palcem: o, kotek. O, piesek. O, znowu kotek. Po kilkudziesięciu takich przykładach Twój mózg sam zrozumiał, czym się różnią. I to jest najważniejszy pomysł w całej tej serii.",
+   "transition": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "Jak uczy się dziecko",
+     "x": 960,
+     "y": 110,
+     "size": 64,
+     "color": "#36e0ff",
+     "align": "center",
+     "box": false,
+     "maxw": 1700,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "up",
+     "start": 0.2,
+     "dur": 0.6,
+     "end": null
+    },
+    {
+     "type": "text",
+     "text": "małe dziecko z mamą w parku, mama pokazuje: „kot”, „pies”, „kot”",
+     "x": 960,
+     "y": 540,
+     "size": 56,
+     "color": "#ffffff",
+     "align": "center",
+     "box": true,
+     "maxw": 1300,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "pop",
+     "start": 0.8,
+     "dur": 0.6,
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "09",
+   "name": "Uczenie maszynowe",
+   "duration": 25.2,
+   "audio": "",
+   "notes": "Uczenie maszynowe, po angielsku machine learning, robi z komputerem to samo, co mama z dzieckiem. Nie piszemy reguł. Dajemy mu tysiące zdjęć z podpisami: to kot, to pies, to kot. Komputer sam szuka, co je odróżnia. Na początku często się myli. Ale za każdym razem, gdy się pomyli, trochę się poprawia. Po tysiącach prób myli się bardzo rzadko.",
+   "transition": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "Uczenie maszynowe",
+     "x": 960,
+     "y": 110,
+     "size": 64,
+     "color": "#36e0ff",
+     "align": "center",
+     "box": false,
+     "maxw": 1700,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "up",
+     "start": 0.2,
+     "dur": 0.6,
+     "end": null
+    },
+    {
+     "type": "text",
+     "text": "mniejsze koło „Uczenie maszynowe” pojawia się w środku dużego; do komputera wpadają zdjęcia z podpisami „kot”, „pies”",
+     "x": 960,
+     "y": 540,
+     "size": 56,
+     "color": "#ffffff",
+     "align": "center",
+     "box": true,
+     "maxw": 1300,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "pop",
+     "start": 0.8,
+     "dur": 0.6,
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "name": "Gdzie to już spotkałeś",
+   "duration": 20.6,
+   "audio": "",
+   "notes": "Uczenie maszynowe spotykasz codziennie. Filtr spamu w poczcie zobaczył miliony maili, które ludzie oznaczyli jako spam, i nauczył się je rozpoznawać. Aplikacja z filmami widzi, co oglądasz, i podpowiada podobne. Nikt nie napisał tam reguły „jak ktoś lubi dinozaury, to pokaż mu smoki”. Komputer sam to zauważył.",
+   "transition": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "Gdzie to już spotkałeś",
+     "x": 960,
+     "y": 110,
+     "size": 64,
+     "color": "#36e0ff",
+     "align": "center",
+     "box": false,
+     "maxw": 1700,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "up",
+     "start": 0.2,
+     "dur": 0.6,
+     "end": null
+    },
+    {
+     "type": "text",
+     "text": "skrzynka mailowa z folderem „Spam”, aplikacja z filmami „Polecane dla Ciebie”",
+     "x": 960,
+     "y": 540,
+     "size": 56,
+     "color": "#ffffff",
+     "align": "center",
+     "box": true,
+     "maxw": 1300,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "pop",
+     "start": 0.8,
+     "dur": 0.6,
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "name": "Mini podsumowanie",
+   "duration": 21.0,
+   "audio": "",
+   "notes": "Zatrzymajmy się na chwilę. AI to wszystkie mądre programy. Uczenie maszynowe to te mądre programy, które uczą się z przykładów, a nie z reguł. Każde uczenie maszynowe to AI, ale nie każde AI to uczenie maszynowe. Tak jak każdy jamnik to pies, ale nie każdy pies to jamnik.",
+   "transition": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "Mini podsumowanie",
+     "x": 960,
+     "y": 110,
+     "size": 64,
+     "color": "#36e0ff",
+     "align": "center",
+     "box": false,
+     "maxw": 1700,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "up",
+     "start": 0.2,
+     "dur": 0.6,
+     "end": null
+    },
+    {
+     "type": "text",
+     "text": "dwa koła: AI i w środku ML",
+     "x": 960,
+     "y": 540,
+     "size": 56,
+     "color": "#ffffff",
+     "align": "center",
+     "box": true,
+     "maxw": 1300,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "pop",
+     "start": 0.8,
+     "dur": 0.6,
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "name": "Sieć neuronowa",
+   "duration": 24.8,
+   "audio": "",
+   "notes": "Jest wiele sposobów, żeby komputer uczył się z przykładów. Najsłynniejszy to sieć neuronowa. Wymyślono ją, patrząc na mózg. W Twoim mózgu są miliardy małych komórek, neuronów, które przekazują sobie sygnały. Sieć neuronowa w komputerze to bardzo uproszczona kopia tego pomysłu: mnóstwo malutkich kalkulatorów połączonych ze sobą. Jak dokładnie działa jeden taki kalkulator, pokażę Ci w następnym odcinku.",
+   "transition": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "Sieć neuronowa",
+     "x": 960,
+     "y": 110,
+     "size": 64,
+     "color": "#36e0ff",
+     "align": "center",
+     "box": false,
+     "maxw": 1700,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "up",
+     "start": 0.2,
+     "dur": 0.6,
+     "end": null
+    },
+    {
+     "type": "text",
+     "text": "małe kółka połączone kreskami, mrugające jak lampki choinkowe",
+     "x": 960,
+     "y": 540,
+     "size": 56,
+     "color": "#ffffff",
+     "align": "center",
+     "box": true,
+     "maxw": 1300,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "pop",
+     "start": 0.8,
+     "dur": 0.6,
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "name": "Deep learning: tasiemka detektywów",
+   "duration": 26.8,
+   "audio": "",
+   "notes": "Te malutkie kalkulatory ustawiamy w rzędy, jeden za drugim. Wyobraź sobie kolejkę detektywów. Pierwszy patrzy na zdjęcie i widzi tylko kreski. Drugi dostaje te kreski i składa je w kółka i trójkąty. Trzeci z kółek i trójkątów składa oczy i uszy. Ostatni patrzy na oczy, uszy i wąsy i mówi: to kot! Każdy detektyw robi mały krok, a razem rozwiązują dużą zagadkę.",
+   "transition": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "Deep learning: tasiemka detektywów",
+     "x": 960,
+     "y": 110,
+     "size": 64,
+     "color": "#36e0ff",
+     "align": "center",
+     "box": false,
+     "maxw": 1700,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "up",
+     "start": 0.2,
+     "dur": 0.6,
+     "end": null
+    },
+    {
+     "type": "text",
+     "text": "rząd detektywów; pierwszy widzi kreski, drugi kółka i trójkąty, trzeci oczy i uszy, ostatni mówi „kot!”",
+     "x": 960,
+     "y": 540,
+     "size": 56,
+     "color": "#ffffff",
+     "align": "center",
+     "box": true,
+     "maxw": 1300,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "pop",
+     "start": 0.8,
+     "dur": 0.6,
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "name": "Dlaczego „głębokie”",
+   "duration": 16.0,
+   "audio": "",
+   "notes": "Każdy taki rząd nazywamy warstwą. Gdy warstw jest dużo, mówimy, że sieć jest głęboka. Stąd nazwa: głębokie uczenie, po angielsku deep learning. To właśnie głębokie sieci rozpoznają Twój głos w telefonie i widzą pieszych przed samochodem.",
+   "transition": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "Dlaczego „głębokie”",
+     "x": 960,
+     "y": 110,
+     "size": 64,
+     "color": "#36e0ff",
+     "align": "center",
+     "box": false,
+     "maxw": 1700,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "up",
+     "start": 0.2,
+     "dur": 0.6,
+     "end": null
+    },
+    {
+     "type": "text",
+     "text": "rząd detektywów się wydłuża, kamera odjeżdża; trzecie koło „Deep learning”",
+     "x": 960,
+     "y": 540,
+     "size": 56,
+     "color": "#ffffff",
+     "align": "center",
+     "box": true,
+     "maxw": 1300,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "pop",
+     "start": 0.8,
+     "dur": 0.6,
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "name": "Czemu dopiero teraz",
+   "duration": 21.0,
+   "audio": "",
+   "notes": "Skoro pomysł jest stary, czemu AI wybuchło dopiero niedawno? Z trzech powodów. Po pierwsze, internet dał nam miliardy przykładów do nauki. Po drugie, karty graficzne do gier okazały się świetne do liczenia sieci. Po trzecie, naukowcy wymyślili sprytniejsze sposoby uczenia. Wszystkie trzy rzeczy zbiegły się około 2012 roku.",
+   "transition": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "Czemu dopiero teraz",
+     "x": 960,
+     "y": 110,
+     "size": 64,
+     "color": "#36e0ff",
+     "align": "center",
+     "box": false,
+     "maxw": 1700,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "up",
+     "start": 0.2,
+     "dur": 0.6,
+     "end": null
+    },
+    {
+     "type": "text",
+     "text": "trzy ikony: góra zdjęć z internetu, gorąca karta graficzna, książka z pomysłami",
+     "x": 960,
+     "y": 540,
+     "size": 56,
+     "color": "#ffffff",
+     "align": "center",
+     "box": true,
+     "maxw": 1300,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "pop",
+     "start": 0.8,
+     "dur": 0.6,
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "name": "LLM",
+   "duration": 18.1,
+   "audio": "",
+   "notes": "I wreszcie najmniejsze koło, o którym mówi dziś cały świat: duże modele językowe, po angielsku LLM. To głębokie sieci, które przeczytały ogromną część tekstów z internetu i książek. Więcej, niż człowiek przeczytałby przez tysiące lat. Tak działają czaty, z którymi rozmawiasz.",
+   "transition": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "LLM",
+     "x": 960,
+     "y": 110,
+     "size": 64,
+     "color": "#36e0ff",
+     "align": "center",
+     "box": false,
+     "maxw": 1700,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "up",
+     "start": 0.2,
+     "dur": 0.6,
+     "end": null
+    },
+    {
+     "type": "text",
+     "text": "czwarte, najmniejsze koło „LLM”; księga z milionami stron wpada do sieci",
+     "x": 960,
+     "y": 540,
+     "size": 56,
+     "color": "#ffffff",
+     "align": "center",
+     "box": true,
+     "maxw": 1300,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "pop",
+     "start": 0.8,
+     "dur": 0.6,
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "name": "Zgadywanie następnego słowa",
+   "duration": 20.2,
+   "audio": "",
+   "notes": "A jak taki model pisze? Gra w grę, którą znasz. Dokończ zdanie: Ala ma… Na pewno pomyślałeś: kota. Model robi dokładnie to samo. Patrzy na początek zdania i zgaduje, jakie słowo będzie najbardziej pasować. Potem dokłada je i zgaduje następne. Słowo po słowie powstaje cała odpowiedź.",
+   "transition": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "Zgadywanie następnego słowa",
+     "x": 960,
+     "y": 110,
+     "size": 64,
+     "color": "#36e0ff",
+     "align": "center",
+     "box": false,
+     "maxw": 1700,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "up",
+     "start": 0.2,
+     "dur": 0.6,
+     "end": null
+    },
+    {
+     "type": "text",
+     "text": "zdanie „Ala ma…”, nad nim słupki: kota 80%, psa 10%, rower 2%",
+     "x": 960,
+     "y": 540,
+     "size": 56,
+     "color": "#ffffff",
+     "align": "center",
+     "box": true,
+     "maxw": 1300,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "pop",
+     "start": 0.8,
+     "dur": 0.6,
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "name": "Czy on myśli?",
+   "duration": 14.8,
+   "audio": "",
+   "notes": "Czy to znaczy, że model naprawdę rozumie świat jak człowiek? Naukowcy się o to sprzeczają. Jedno jest pewne: potrafi bardzo pewnym głosem powiedzieć coś nieprawdziwego. Dlatego ważne rzeczy zawsze sprawdzaj w drugim źródle.",
+   "transition": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "Czy on myśli?",
+     "x": 960,
+     "y": 110,
+     "size": 64,
+     "color": "#36e0ff",
+     "align": "center",
+     "box": false,
+     "maxw": 1700,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "up",
+     "start": 0.2,
+     "dur": 0.6,
+     "end": null
+    },
+    {
+     "type": "text",
+     "text": "czat z dymkiem pewnej siebie, ale błędnej odpowiedzi, czerwony wykrzyknik",
+     "x": 960,
+     "y": 540,
+     "size": 56,
+     "color": "#ffffff",
+     "align": "center",
+     "box": true,
+     "maxw": 1300,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "pop",
+     "start": 0.8,
+     "dur": 0.6,
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "name": "Cały obrazek",
+   "duration": 20.2,
+   "audio": "",
+   "notes": "Połóżmy wszystko razem, jak matrioszki, czyli laleczki jedna w drugiej. Największa to AI: wszystkie mądre programy. W niej uczenie maszynowe: programy, które uczą się z przykładów. W nim deep learning: uczenie na sieciach z wieloma warstwami. A w środku LLM: głębokie sieci, które nauczyły się języka.",
+   "transition": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "Cały obrazek",
+     "x": 960,
+     "y": 110,
+     "size": 64,
+     "color": "#36e0ff",
+     "align": "center",
+     "box": false,
+     "maxw": 1700,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "up",
+     "start": 0.2,
+     "dur": 0.6,
+     "end": null
+    },
+    {
+     "type": "text",
+     "text": "cztery koła jedno w drugim jak matrioszki, każde podpisane i z ikonką",
+     "x": 960,
+     "y": 540,
+     "size": 56,
+     "color": "#ffffff",
+     "align": "center",
+     "box": true,
+     "maxw": 1300,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "pop",
+     "start": 0.8,
+     "dur": 0.6,
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "name": "Co zapamiętać",
+   "duration": 16.8,
+   "audio": "",
+   "notes": "Jeśli masz zapamiętać trzy rzeczy, niech to będą te. Jeden: AI to szerokie hasło, jak słowo „sport”. Dwa: współczesna AI uczy się z przykładów, tak jak Ty uczyłeś się rozpoznawać koty. Trzy: czat pisze, zgadując słowo po słowie.",
+   "transition": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "Co zapamiętać",
+     "x": 960,
+     "y": 110,
+     "size": 64,
+     "color": "#36e0ff",
+     "align": "center",
+     "box": false,
+     "maxw": 1700,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "up",
+     "start": 0.2,
+     "dur": 0.6,
+     "end": null
+    },
+    {
+     "type": "text",
+     "text": "trzy punkty na ekranie do zrzutu",
+     "x": 960,
+     "y": 540,
+     "size": 56,
+     "color": "#ffffff",
+     "align": "center",
+     "box": true,
+     "maxw": 1300,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "pop",
+     "start": 0.8,
+     "dur": 0.6,
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "name": "Zakończenie",
+   "duration": 18.5,
+   "audio": "",
+   "notes": "W następnym odcinku zajrzymy do środka sieci i poznamy jej najmniejszą cegiełkę, sztuczny neuron. Pokażę Ci, jak taki neuron decyduje, czy iść na spacer. Napisz w komentarzu, czy przykład z kotem był jasny. AI o AI, po ludzku. Subskrybuj, żeby nie przegapić.",
+   "transition": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "Zakończenie",
+     "x": 960,
+     "y": 110,
+     "size": 64,
+     "color": "#36e0ff",
+     "align": "center",
+     "box": false,
+     "maxw": 1700,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "up",
+     "start": 0.2,
+     "dur": 0.6,
+     "end": null
+    },
+    {
+     "type": "text",
+     "text": "neuron z kropką i trzema wejściami, znak zapytania",
+     "x": 960,
+     "y": 540,
+     "size": 56,
+     "color": "#ffffff",
+     "align": "center",
+     "box": true,
+     "maxw": 1300,
+     "src": "",
+     "h": 600,
+     "w": 400,
+     "anim": "pop",
+     "start": 0.8,
+     "dur": 0.6,
+     "end": null
+    }
+   ]
+  }
+ ]
+}
