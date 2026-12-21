@@ -98,4 +98,14 @@ class H(http.server.SimpleHTTPRequestHandler):
         self.send_json({'error': 'nieznane'}, 404)
 
 if __name__ == '__main__':
-    http.server.ThreadingHTTPServer(('127.0.0.1', PORT), H).serve_forever()
+    srv = http.server.ThreadingHTTPServer(('127.0.0.1', PORT), H)
+    url = f'http://127.0.0.1:{PORT}/06-edytor/editor.html'
+    print('=' * 60)
+    print(' Serwer działa.')
+    print(' Otwórz edytor: ' + url)
+    print(' (Ctrl+C kończy)')
+    print('=' * 60, flush=True)
+    if not os.environ.get('NO_BROWSER'):
+        import webbrowser; threading.Timer(0.8, lambda: webbrowser.open(url)).start()
+    try: srv.serve_forever()
+    except KeyboardInterrupt: print('Serwer zatrzymany.')
