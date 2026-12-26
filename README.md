@@ -17,7 +17,7 @@ git clone https://github.com/andrzejignaczak/aixai.git
 cd aixai
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-python modul0/odc02-sztuczny-neuron/neuron.py
+python modul0/odc01-czym-jest-ai/reguly_vs_uczenie.py
 ```
 
 ## Spis odcinków
@@ -27,10 +27,6 @@ python modul0/odc02-sztuczny-neuron/neuron.py
 | Odc. | Temat | Kod |
 |---|---|---|
 | 1 | Czym jest AI, ML, deep learning i LLM | [`modul0/odc01-czym-jest-ai`](modul0/odc01-czym-jest-ai) |
-| 2 | Sztuczny neuron (Neo) | [`modul0/odc02-sztuczny-neuron`](modul0/odc02-sztuczny-neuron) |
-| 3 | Funkcje aktywacji | [`modul0/odc03-funkcje-aktywacji`](modul0/odc03-funkcje-aktywacji) |
-| 4 | Matematyka AI bez strachu | [`modul0/odc04-matematyka-ai`](modul0/odc04-matematyka-ai) |
-| 5 | Pierwszy kod: Neo w Pythonie (Colab) | [`modul0/odc05-pierwszy-kod`](modul0/odc05-pierwszy-kod) |
 
 Kolejne moduły (sieci wielowarstwowe, CNN, RNN/LSTM, transformery i dalej) dojdą razem z odcinkami.
 
