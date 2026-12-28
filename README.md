@@ -27,6 +27,7 @@ python modul0/odc01-czym-jest-ai/reguly_vs_uczenie.py
 | Odc. | Temat | Kod |
 |---|---|---|
 | 1 | Czym jest AI, ML, deep learning i LLM | [`modul0/odc01-czym-jest-ai`](modul0/odc01-czym-jest-ai) |
+| 2 | Sztuczny neuron | [`modul0/odc02-sztuczny-neuron`](modul0/odc02-sztuczny-neuron) · [![Otwórz w Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/andrzejignaczak/aixai/blob/main/modul0/odc02-sztuczny-neuron/odc02_neuron.ipynb) |
 
 Kolejne moduły (sieci wielowarstwowe, CNN, RNN/LSTM, transformery i dalej) dojdą razem z odcinkami.
 
