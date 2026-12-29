@@ -29,6 +29,7 @@ python modul0/odc01-czym-jest-ai/reguly_vs_uczenie.py
 | 1 | Czym jest AI, ML, deep learning i LLM | [`modul0/odc01-czym-jest-ai`](modul0/odc01-czym-jest-ai) · [![Otwórz w Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/andrzejignaczak/aixai/blob/main/modul0/odc01-czym-jest-ai/odc01-kod-z-filmu.ipynb) |
 | 2 | Sztuczny neuron | [`modul0/odc02-sztuczny-neuron`](modul0/odc02-sztuczny-neuron) · [![Otwórz w Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/andrzejignaczak/aixai/blob/main/modul0/odc02-sztuczny-neuron/odc02_neuron.ipynb) |
 | 3 | Funkcje aktywacji | [`modul0/odc03-funkcje-aktywacji`](modul0/odc03-funkcje-aktywacji) · [![Otwórz w Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/andrzejignaczak/aixai/blob/main/modul0/odc03-funkcje-aktywacji/odc03_funkcje_aktywacji.ipynb) |
+| 4 | Matematyka AI bez strachu | [`modul0/odc04-matematyka-ai`](modul0/odc04-matematyka-ai) · [![Otwórz w Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/andrzejignaczak/aixai/blob/main/modul0/odc04-matematyka-ai/odc04_matematyka_ai.ipynb) |
 
 Kolejne moduły (sieci wielowarstwowe, CNN, RNN/LSTM, transformery i dalej) dojdą razem z odcinkami.
 
