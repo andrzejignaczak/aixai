@@ -31,6 +31,7 @@ python modul0/odc01-czym-jest-ai/reguly_vs_uczenie.py
 | 3 | Funkcje aktywacji | [`modul0/odc03-funkcje-aktywacji`](modul0/odc03-funkcje-aktywacji) · [![Otwórz w Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/andrzejignaczak/aixai/blob/main/modul0/odc03-funkcje-aktywacji/odc03_funkcje_aktywacji.ipynb) |
 | 4 | Matematyka AI bez strachu | [`modul0/odc04-matematyka-ai`](modul0/odc04-matematyka-ai) · [![Otwórz w Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/andrzejignaczak/aixai/blob/main/modul0/odc04-matematyka-ai/odc04_matematyka_ai.ipynb) |
 | 5 | Pierwszy kod w Pythonie | [`modul0/odc05-pierwszy-kod`](modul0/odc05-pierwszy-kod) · [![Otwórz w Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/andrzejignaczak/aixai/blob/main/modul0/odc05-pierwszy-kod/odc05_pierwszy_kod.ipynb) |
+| 6 | 9 pojęć o ChatGPT (tokeny, temperatura) | [`modul0/odc06-pojecia-chatgpt`](modul0/odc06-pojecia-chatgpt) · [![Otwórz w Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/andrzejignaczak/aixai/blob/main/modul0/odc06-pojecia-chatgpt/odc06_pojecia_chatgpt.ipynb) |
 
 Kolejne moduły (sieci wielowarstwowe, CNN, RNN/LSTM, transformery i dalej) dojdą razem z odcinkami.
 
